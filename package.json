@@ -1,5 +1,4 @@
 {
-  "private": true,
   "scripts": {
     "preinstall": "npx only-allow pnpm",
     "dev": "pnpm -r dev",
@@ -15,14 +14,7 @@
     "dep:self-upgrade:minor": "pnpm dep:self-upgrade:major -t minor"
   },
   "keywords": [],
-  "author": {
-    "name": "Matteo Alessani",
-    "email": "matteo@commercelayer.io"
-  },
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/commercelayer/monorepo-starter.git"
-  },
+
   "license": "MIT",
   "engines": {
     "node": ">=18",
