@@ -1,0 +1,45 @@
+{
+  "private": true,
+  "scripts": {
+    "preinstall": "npx only-allow pnpm",
+    "dev": "pnpm -r dev",
+    "build": "pnpm -r build",
+    "preview": "pnpm -r preview",
+    "lint": "pnpm -r lint",
+    "lint:fix": "pnpm -r lint:fix",
+    "test": "pnpm -r test",
+    "test:e2e": "pnpm -r test:e2e",
+    "dep:upgrade:major": "pnpm -r exec npm-check-updates -u",
+    "dep:upgrade:minor": "pnpm dep:upgrade:major -t minor",
+    "dep:self-upgrade:major": "pnpm exec npm-check-updates -u",
+    "dep:self-upgrade:minor": "pnpm dep:self-upgrade:major -t minor"
+  },
+  "keywords": [],
+  "author": {
+    "name": "Matteo Alessani",
+    "email": "matteo@commercelayer.io"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/commercelayer/monorepo-starter.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18",
+    "pnpm": ">=7"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "devDependencies": {
+    "@biomejs/biome": "^2.3.8",
+    "lerna": "^9.0.3",
+    "npm-check-updates": "^19.2.0"
+  },
+  "resolutions": {
+    "axios": ">=1.12.0",
+    "glob": ">=11.1.0",
+    "js-yaml": ">=3.14.2",
+    "tar": ">=7.5.2"
+  }
+}
